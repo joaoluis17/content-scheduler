@@ -1,0 +1,94 @@
+/**
+ * Content Scheduler – admin styles.
+ */
+
+/* Meta box inputs */
+.cs-datetime-input {
+	width: 100%;
+	max-width: 220px;
+}
+
+.cs-meta-description {
+	color: #646970;
+	font-size: 12px;
+	margin-top: 0;
+}
+
+/* Status badges */
+.cs-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.cs-badge--active {
+	background: #d1fae5;
+	color: #065f46;
+}
+
+.cs-badge--upcoming {
+	background: #dbeafe;
+	color: #1e40af;
+}
+
+.cs-badge--expired {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+/* Dashboard */
+.cs-dashboard h2 {
+	font-size: 1.1em;
+	margin-top: 2em;
+}
+
+.cs-shortcode-reference {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin-top: 20px;
+}
+
+.cs-code-block {
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+	padding: 12px 16px;
+	margin: 12px 0;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+	line-height: 1.7;
+}
+
+.cs-attr-table {
+	margin-top: 12px;
+}
+
+.cs-attr-table code {
+	background: #f0f0f1;
+	padding: 1px 5px;
+	border-radius: 2px;
+	font-size: 12px;
+}
+
+.cs-scheduled-list {
+	margin-top: 24px;
+}
+
+.cs-list-table {
+	margin-top: 10px;
+}
+
+.cs-empty-state {
+	color: #646970;
+	font-style: italic;
+}
+
+.cs-na {
+	color: #bbb;
+}

@@ -1,0 +1,18 @@
+/**
+ * Content Scheduler – front-end styles.
+ *
+ * The .cs-hidden class is the source of truth for hiding.
+ * The inline style="display:none" is added server-side as a
+ * no-JS fallback; this class handles the CSS layer.
+ */
+
+.cs-scheduled-content.cs-hidden,
+.cs-post-hidden.cs-hidden {
+	display: none !important;
+}
+
+/* Visible state — reset any leftover inline style (JS use-case). */
+.cs-scheduled-content:not(.cs-hidden),
+.cs-post-hidden:not(.cs-hidden) {
+	display: revert;
+}

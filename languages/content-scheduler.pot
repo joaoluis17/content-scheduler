@@ -1,0 +1,123 @@
+# Copyright (C) 2024 Content Scheduler
+# This file is distributed under the same license as the Content Scheduler plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Content Scheduler 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/content-scheduler\n"
+"POT-Creation-Date: 2024-01-01T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: WP-CLI 2.8.0\n"
+"X-Domain: content-scheduler\n"
+
+msgid "Schedule any content to appear and disappear automatically using a simple shortcode. Works with Gutenberg, Elementor, widgets, carousels and any HTML content."
+msgstr ""
+
+msgid "Content Scheduler"
+msgstr ""
+
+msgid "CS Scheduler"
+msgstr ""
+
+msgid "Leave empty to always show. Dates use your site's timezone."
+msgstr ""
+
+msgid "Show from"
+msgstr ""
+
+msgid "Hide after"
+msgstr ""
+
+msgid "Visible now"
+msgstr ""
+
+msgid "Scheduled"
+msgstr ""
+
+msgid "Expired"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+msgid "Shortcode Reference"
+msgstr ""
+
+msgid "Wrap any content with the shortcode below to control when it appears:"
+msgstr ""
+
+msgid "Attribute"
+msgstr ""
+
+msgid "Required"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Example"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Date/time to start showing content"
+msgstr ""
+
+msgid "Date/time to stop showing content"
+msgstr ""
+
+msgid "Custom HTML id for the wrapper div"
+msgstr ""
+
+msgid "Extra CSS class(es) for the wrapper"
+msgstr ""
+
+msgid "Posts & Pages with Schedule"
+msgstr ""
+
+msgid "No posts or pages have a full-page schedule set yet. Use the meta box on any post/page editor."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Show from"
+msgstr ""
+
+msgid "Hide after"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "View"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Remove schedule from this post?"
+msgstr ""
+
+msgid "Ação não autorizada."
+msgstr ""
+
+msgid "Sem permissão."
+msgstr ""
